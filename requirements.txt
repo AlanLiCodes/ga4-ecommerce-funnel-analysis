@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+plotly>=5.18
+google-cloud-bigquery>=3.11
+db-dtypes>=1.1
+# dev
+pytest>=7.4
+sqlglot>=20.0
